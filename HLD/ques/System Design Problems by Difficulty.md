@@ -1,0 +1,73 @@
+# System Design Problems by Difficulty
+
+56 unique problems merged from [systemdesign.io](https://systemdesign.io/) and [Hello Interview](https://www.hellointerview.com/learn/system-design/problem-breakdowns/bitly). Where both sites cover the same or a similar problem, only the Hello Interview link is kept.
+
+The difficulty ranking is my own judgment and may differ from Hello Interview's labels. Within each tier, problems are in a suggested study order.
+
+## 🟢 Easy (12)
+
+1. [Bitly](https://www.hellointerview.com/learn/system-design/problem-breakdowns/bitly)
+2. [Pastebin](https://systemdesign.io/question/design-pastebin)
+3. [Weather Application](https://systemdesign.io/question/design-a-weather-application)
+4. [Login & Authentication System](https://systemdesign.io/question/design-a-user-login-and-authentication-system)
+5. [Netflix: Limit Screens per User](https://systemdesign.io/question/netflix-limit-the-number-of-screens-each-user-can-watch)
+6. [Google Calendar](https://systemdesign.io/question/design-google-calendar)
+7. [Price Tracking Service](https://www.hellointerview.com/learn/system-design/problem-breakdowns/camelcamelcamel)
+8. [Count of Users Viewing a Page](https://systemdesign.io/question/design-a-feature-to-show-the-number-of-users-viewing-a-page)
+9. [Parts Compatibility for eCommerce](https://systemdesign.io/question/design-a-parts-compatibility-feature-for-ecommerce-site)
+10. [Strava](https://www.hellointerview.com/learn/system-design/problem-breakdowns/strava)
+11. [File Downloader Library](https://systemdesign.io/question/design-a-file-downloader-library)
+12. [IoC / Dependency Injection Framework](https://systemdesign.io/question/design-an-ioc-or-dependency-injection-framework)
+
+## 🟡 Medium (22)
+
+1. [Rate Limiter](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter)
+2. [Dropbox](https://www.hellointerview.com/learn/system-design/problem-breakdowns/dropbox)
+3. [Instagram](https://www.hellointerview.com/learn/system-design/problem-breakdowns/instagram)
+4. [Yelp](https://www.hellointerview.com/learn/system-design/problem-breakdowns/yelp)
+5. [Typeahead / Autocomplete](https://systemdesign.io/question/design-typeahead-suggestion-autocomplete)
+6. [News Aggregator](https://www.hellointerview.com/learn/system-design/problem-breakdowns/google-news)
+7. [LeetCode](https://www.hellointerview.com/learn/system-design/problem-breakdowns/leetcode)
+8. [Notification System](https://www.hellointerview.com/learn/system-design/problem-breakdowns/notification-system)
+9. [Web Crawler](https://www.hellointerview.com/learn/system-design/problem-breakdowns/web-crawler)
+10. [FB News Feed](https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-news-feed)
+11. [WhatsApp](https://www.hellointerview.com/learn/system-design/problem-breakdowns/whatsapp)
+12. [YouTube](https://www.hellointerview.com/learn/system-design/problem-breakdowns/youtube)
+13. [Tinder](https://www.hellointerview.com/learn/system-design/problem-breakdowns/tinder)
+14. [Ticketmaster](https://www.hellointerview.com/learn/system-design/problem-breakdowns/ticketmaster)
+15. [Local Delivery Service](https://www.hellointerview.com/learn/system-design/problem-breakdowns/gopuff)
+16. [FB Live Comments](https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-live-comments)
+17. [Online Chess](https://www.hellointerview.com/learn/system-design/problem-breakdowns/online-chess)
+18. [Online Auction](https://www.hellointerview.com/learn/system-design/problem-breakdowns/online-auction)
+19. [Job Scheduler](https://www.hellointerview.com/learn/system-design/problem-breakdowns/job-scheduler)
+20. [On-Call Escalation System](https://systemdesign.io/question/design-an-oncall-escalation-system)
+21. [Facebook Marketplace](https://systemdesign.io/question/build-a-marketplace-feature-for-facebook)
+22. [Count Facebook Likes for High-Profile Users](https://systemdesign.io/question/count-facebook-likes-especially-for-popular-users)
+
+## 🟠 Hard (17)
+
+1. [Uber](https://www.hellointerview.com/learn/system-design/problem-breakdowns/uber)
+2. [YouTube Top K](https://www.hellointerview.com/learn/system-design/problem-breakdowns/top-k)
+3. [Ad Click Aggregator](https://www.hellointerview.com/learn/system-design/problem-breakdowns/ad-click-aggregator)
+4. [FB Post Search](https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-post-search)
+5. [Flash Sale](https://www.hellointerview.com/learn/system-design/problem-breakdowns/flash-sale)
+6. [Robinhood](https://www.hellointerview.com/learn/system-design/problem-breakdowns/robinhood)
+7. [Metrics Monitoring](https://www.hellointerview.com/learn/system-design/problem-breakdowns/metrics-monitoring)
+8. [Distributed Cache](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-cache)
+9. [Payment System](https://www.hellointerview.com/learn/system-design/problem-breakdowns/payment-system)
+10. [Google Docs](https://www.hellointerview.com/learn/system-design/problem-breakdowns/google-docs)
+11. [ChatGPT](https://www.hellointerview.com/learn/system-design/problem-breakdowns/chatgpt)
+12. [Uber Surge Pricing](https://systemdesign.io/question/surge-pricing-system-uber)
+13. [A/B Testing System](https://systemdesign.io/question/design-an-ab-testing-system-like-optimizely)
+14. [Distributed Tracing](https://systemdesign.io/question/design-a-distributed-tracing-system)
+15. [Ads Management & Display for a Social Feed](https://systemdesign.io/question/develop-ads-management-and-display-system-for-social-feed)
+16. [Sorting Large Data Sets](https://systemdesign.io/question/design-a-system-for-sorting-large-data-sets)
+17. [Migrate Large Data to Google Cloud](https://systemdesign.io/question/create-a-system-to-migrate-large-data-to-google-cloud)
+
+## 🔴 Very Hard (5)
+
+1. [Distributed Queue (RabbitMQ)](https://systemdesign.io/question/design-a-distributed-queue-like-rabbitmq)
+2. [Distributed Stream Processing (Kafka)](https://systemdesign.io/question/design-a-stream-processing-system-like-kafka)
+3. [Control Plane for a Distributed Database](https://systemdesign.io/question/design-a-control-plane-for-a-distributed-database)
+4. [Distributed File Transfer (BitTorrent)](https://systemdesign.io/question/create-a-distributed-file-transfer-system-like-bittorrent)
+5. [Distributed Botnet](https://systemdesign.io/question/design-a-distributed-botnet)
